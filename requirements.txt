@@ -1,0 +1,13 @@
+fastapi
+httpx
+matplotlib
+numpy
+pillow
+python-multipart
+pytest
+scikit-learn
+torch
+torchinfo
+torchvision
+tqdm
+uvicorn

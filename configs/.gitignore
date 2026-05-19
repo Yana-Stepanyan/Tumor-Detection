@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+*.egg
+build/
+dist/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+.env/
+.env.*
+!.env.example
+
+# Data and large artifacts
+data/
+checkpoints/
+gradcam_results/
+model_viz/
+all data analyses/
+
+# Local outputs
+loss_acc_curves.png
+results.txt
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
